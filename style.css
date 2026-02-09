@@ -52,6 +52,10 @@ button:hover {
     opacity: 0.9;
 }
 
+button:active {
+    background-color: #0056b3;
+}
+
 #output {
     margin-top: 15px;
     font-weight: bold;
